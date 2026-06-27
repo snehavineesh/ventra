@@ -409,14 +409,13 @@ body.dark{background:linear-gradient(135deg,#0f0c29 0%,#1a1040 50%,#24243e 100%)
 // ═══════════════════════════════════════════
 // FIREBASE
 // ═══════════════════════════════════════════
-const fb=firebase.initializeApp({
-  apiKey:"AIzaSyAocdlCqPTlPZwJIC7EC7PQMh_YbRWFw0s",
-  authDomain:"mindsync-ec55a.firebaseapp.com",
-  databaseURL:"https://mindsync-ec55a-default-rtdb.firebaseio.com",
-  projectId:"mindsync-ec55a",
-  storageBucket:"mindsync-ec55a.firebasestorage.app",
-  messagingSenderId:"927873282730",
-  appId:"1:927873282730:web:631b0eafa707bfadd516d3"
+apiKey: "YOUR_API_KEY",
+authDomain: "YOUR_PROJECT.firebaseapp.com",
+databaseURL: "https://YOUR_PROJECT-default-rtdb.firebaseio.com",
+projectId: "YOUR_PROJECT_ID",
+storageBucket: "YOUR_PROJECT.firebasestorage.app",
+messagingSenderId: "YOUR_SENDER_ID",
+appId: "YOUR_APP_ID"
 });
 const auth=fb.auth(), db=fb.database();
 
